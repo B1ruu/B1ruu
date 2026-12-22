@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="119" height="32" viewBox="0 0 119 32" role="img" shape-rendering="crispEdges">
+<title>LinkedIn</title>
+<rect width="119" height="32" rx="7" fill="#182b4b" shape-rendering="geometricPrecision"/>
+<rect x="12" y="8" width="16" height="16" rx="2" fill="#7ad9ff" shape-rendering="geometricPrecision"/><text x="13.5" y="21.5" font-size="14" font-family="Arial,sans-serif" font-weight="bold" fill="#182b4b">in</text>
+<text x="36" y="21" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="white">LinkedIn</text><path fill="none" stroke="#7ad9ff" stroke-width="1.5" shape-rendering="geometricPrecision" d="M98 20l8-8m-8 0h8v8"/>
+</svg>
