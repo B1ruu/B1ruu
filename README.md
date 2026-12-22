@@ -1,43 +1,13 @@
-# Hi 👋, I'm Biru (B1ruu)
+# Hi, I’m Biru 👋
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?color=00F7FF&lines=B.Tech+Student;Tech+Enthusiast;Future+Software+Engineer;Love+Gaming+🎮)
+I’m a B.Tech student building web apps with React and TypeScript. I like making tools that keep working when the Wi-Fi drops.
 
----
+### Projects
 
-## 🚀 About Me
-- 🎓 B.Tech Undergraduate
-- 💻 Passionate about Technology & Programming
-- 🎮 Into Gaming & Esports
-- 🌱 Currently learning: C, Data Structures, Web Development
-- 🎯 Goal: Become a Skilled Software Engineer
+- **[CampusKit](https://github.com/B1ruu/CampusKit)** puts classes, assignments, and exams on one weekly calendar.
+- **[LifeOS](https://github.com/B1ruu/LifeOS)** tracks tasks, habits, and spending offline, with data stored in your browser.
+- **[StudentConnect](https://github.com/B1ruu/student-connect)** helps students find teammates and join projects.
 
----
+I’m also learning data structures and algorithms. Outside of coding, I’m into gaming and esports.
 
-## 🛠️ Tech Stack
-- 💻 Languages: C, C++, Python
-- ⚙️ Tools: Git, VS Code
-- 📚 Concepts: Data Structures & Problem Solving
-
----
-
-## 📊 GitHub Stats
-![Biru's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=B1ruu&show_icons=true&theme=tokyonight)
-
----
-
-## 🔥 GitHub Streak
-![GitHub Streak](https://streak-stats.demolab.com?user=B1ruu&theme=tokyonight)
-
----
-
-## 🧠 Currently Working On
-- 📌 Improving DSA skills
-- 🌐 Learning Web Development
-- ⚡ Building small projects
-
----
-
-## 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/birupakshya-mahakul/
-- Email: birupakshya.mahakul.17@gmail.com
-
+[LinkedIn](https://www.linkedin.com/in/birupakshya-mahakul/) · [Email](mailto:birupakshya.mahakul.17@gmail.com)
