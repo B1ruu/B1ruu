@@ -1,4 +1,4 @@
-<img src="./assets/cinematic-hero.svg" width="100%" alt="Biru — cinematic moonlit pixel-art mountains, B.Tech CSE and software developer">
+<img src="./assets/cinematic-landscape.svg" width="100%" alt="Biru — cinematic moonlit mountain landscape, B.Tech CSE and software developer">
 
 <h1 align="center">Birupakshya Mahakul</h1>
 <p align="center"><strong>Computer Science Student · Software Developer</strong></p>
