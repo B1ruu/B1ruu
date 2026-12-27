@@ -17,9 +17,8 @@ Currently learning data structures and algorithms, and building local-first appl
 <a href="https://github.com/B1ruu/ArenaSync"><img src="./assets/arena.svg" width="60" alt="ArenaSync"></a><br>
 <strong><a href="https://github.com/B1ruu/ArenaSync">ArenaSync</a></strong> · Release candidate<br>
 Offline-first esports tournament management, Battle Royale scoring, elimination brackets, LAN spectator views and OBS overlays.<br>
-<code>Node.js</code> <code>SQLite</code><br><br>
-<a href="https://github.com/B1ruu/ArenaSync"><img src="https://raw.githubusercontent.com/B1ruu/ArenaSync/main/docs/screenshots/desk.png" width="720" alt="ArenaSync scoring desk screenshot"></a><br>
-<a href="https://github.com/B1ruu/ArenaSync/blob/main/docs/screenshots/bracket.png">Bracket</a> · <a href="https://github.com/B1ruu/ArenaSync/blob/main/docs/screenshots/phone.png">Spectator view</a> · <a href="https://github.com/B1ruu/ArenaSync/blob/main/docs/screenshots/obs.png">OBS</a>
+<code>Node.js</code> <code>SQLite</code><br>
+<a href="https://github.com/B1ruu/ArenaSync">Explore project</a>
 </td></tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/B1ruu/PortPeek"><img src="./assets/portpeek.svg" width="60" alt="PortPeek"></a><br><strong><a href="https://github.com/B1ruu/PortPeek">PortPeek</a></strong><br>Cross-platform TCP port inspection CLI with process identification and JSON output.<br><code>TypeScript</code> <code>Node.js</code></td>
@@ -36,18 +35,18 @@ Offline-first esports tournament management, Battle Royale scoring, elimination 
 | Languages | <img src="https://skillicons.dev/icons?i=ts,js,py,c,cpp" height="36" alt="TypeScript, JavaScript, Python, C, C++"> |
 | Frontend | <img src="https://skillicons.dev/icons?i=react,tailwind" height="36" alt="React, Tailwind"> |
 | Backend | <img src="https://skillicons.dev/icons?i=nodejs,express" height="36" alt="Node.js, Express"> |
-| Data | <img src="https://skillicons.dev/icons?i=sqlite,mongodb" height="36" alt="SQLite, MongoDB"> · IndexedDB |
+| Data | <img src="https://skillicons.dev/icons?i=mongodb" height="36" alt="MongoDB"> · SQLite · IndexedDB |
 | Workflow | <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" height="36" alt="Git, GitHub, VS Code, Vercel"> |
 
 ## GitHub activity
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=B1ruu&amp;show_icons=true&amp;hide_border=true&amp;bg_color=121632&amp;title_color=64f6d9&amp;text_color=b1ccff&amp;icon_color=9674df" width="48%" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=B1ruu&amp;layout=compact&amp;hide_border=true&amp;bg_color=121632&amp;title_color=64f6d9&amp;text_color=b1ccff" width="48%" alt="Repository languages">
+<img src="https://github-readme-stats.vercel.app/api?username=B1ruu&amp;show_icons=true&amp;hide_border=true&amp;bg_color=121632&amp;title_color=64f6d9&amp;text_color=b1ccff&amp;icon_color=9674df" width="420" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=B1ruu&amp;layout=compact&amp;hide_border=true&amp;bg_color=121632&amp;title_color=64f6d9&amp;text_color=b1ccff" width="420" alt="Repository languages">
 </p>
 <p align="center"><img src="https://streak-stats.demolab.com/?user=B1ruu&amp;hide_border=true&amp;background=121632&amp;ring=9674df&amp;fire=64f6d9&amp;currStreakLabel=64f6d9&amp;sideLabels=b1ccff&amp;dates=b1ccff&amp;currStreakNum=ffffff&amp;sideNums=ffffff" alt="Contribution streak"></p>
 
-[View animated contribution snake](https://github.com/B1ruu/B1ruu/blob/output/snake.svg) (generated daily by GitHub Actions).
+<p align="center"><img src="https://raw.githubusercontent.com/B1ruu/B1ruu/output/snake.svg" width="100%" alt="Animated GitHub contribution snake"></p>
 
 ## Let's connect
 
