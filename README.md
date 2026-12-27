@@ -1,12 +1,12 @@
 <img src="./assets/cinematic-landscape.svg" width="100%" alt="Biru — cinematic moonlit mountain landscape, B.Tech CSE and software developer">
 
 <h1 align="center">Birupakshya Mahakul</h1>
-<p align="center"><strong>Computer Science Student · Software Developer</strong></p>
+<p align="center"><strong>Second-year B.Tech Student at KIIT · Software Developer</strong></p>
 <p align="center">Offline-first applications · Developer tools · Esports software</p>
 
 ## About me
 
-I'm a second-year B.Tech CSE student at ITER, India. I build practical software that solves everyday problems, works reliably offline where possible, and gives users control over their data.
+I'm a second-year B.Tech student at KIIT, India. I build practical software that solves everyday problems, works reliably offline where possible, and gives users control over their data.
 
 Currently learning data structures and algorithms, and building local-first applications and tournament tools.
 
