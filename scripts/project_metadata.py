@@ -16,7 +16,7 @@ for project in PROJECTS:
     releases = api("/repos/B1ruu/" + project + "/releases?per_page=1")
     version = releases[0]["tag_name"] if releases else ""
     status = ("Pre-release" if releases[0]["prerelease"] else "Release") if releases else ""
-    path = pathlib.Path("assets/card-" + project.lower() + ".svg")
+    path = pathlib.Path("assets/archive-" + project.lower() + "-v2.svg")
     svg = re.sub(r'<!-- metadata:start -->.*?<!-- metadata:end -->', "", path.read_text(), flags=re.S)
     root = ET.fromstring(svg)
     height = int(root.attrib["height"])
