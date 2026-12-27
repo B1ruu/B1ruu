@@ -25,11 +25,7 @@ Currently learning data structures and algorithms, and building local-first appl
 ## Technical toolkit
 
 <p align="center">
-<img src="./assets/toolkit-languages.svg" width="500" alt="TypeScript, JavaScript, Python, C, C++">
-<img src="./assets/toolkit-frontend.svg" width="200" alt="React, Tailwind CSS">
-<img src="./assets/toolkit-backend.svg" width="200" alt="Node.js, Express">
-<img src="./assets/toolkit-data.svg" width="300" alt="MongoDB, SQLite, IndexedDB">
-<img src="./assets/toolkit-workflow.svg" width="400" alt="Git, GitHub, VS Code, Vercel">
+<img src="https://skillicons.dev/icons?i=ts,js,py,c,cpp,react,tailwind,nodejs,express,mongodb,sqlite,git,github,vscode,vercel&amp;perline=15&amp;theme=dark" width="100%" alt="TypeScript, JavaScript, Python, C, C++, React, Tailwind CSS, Node.js, Express, MongoDB, SQLite, Git, GitHub, VS Code, Vercel">
 </p>
 
 ## GitHub activity
