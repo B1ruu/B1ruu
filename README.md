@@ -24,13 +24,13 @@ Currently learning data structures and algorithms, and building local-first appl
 
 ## Technical toolkit
 
-| Area | Tools |
-| --- | --- |
-| Languages | <img src="./assets/toolkit-languages.svg" width="500" alt="TypeScript, JavaScript, Python, C, C++"> |
-| Frontend | <img src="./assets/toolkit-frontend.svg" width="200" alt="React, Tailwind CSS"> |
-| Backend | <img src="./assets/toolkit-backend.svg" width="200" alt="Node.js, Express"> |
-| Data | <img src="./assets/toolkit-data.svg" width="300" alt="MongoDB, SQLite, IndexedDB"> |
-| Workflow | <img src="./assets/toolkit-workflow.svg" width="400" alt="Git, GitHub, VS Code, Vercel"> |
+<p align="center">
+<img src="./assets/toolkit-languages.svg" width="500" alt="TypeScript, JavaScript, Python, C, C++">
+<img src="./assets/toolkit-frontend.svg" width="200" alt="React, Tailwind CSS">
+<img src="./assets/toolkit-backend.svg" width="200" alt="Node.js, Express">
+<img src="./assets/toolkit-data.svg" width="300" alt="MongoDB, SQLite, IndexedDB">
+<img src="./assets/toolkit-workflow.svg" width="400" alt="Git, GitHub, VS Code, Vercel">
+</p>
 
 ## GitHub activity
 
