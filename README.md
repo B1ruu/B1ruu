@@ -12,21 +12,15 @@ Currently learning data structures and algorithms, and building local-first appl
 
 ## Featured projects
 
-<table>
-<tr><td colspan="2" align="center">
-<a href="https://github.com/B1ruu/ArenaSync"><img src="./assets/arena.svg" width="60" alt="ArenaSync"></a><br>
-<strong><a href="https://github.com/B1ruu/ArenaSync">ArenaSync</a></strong> · Release candidate<br>
-Offline-first esports tournament management, Battle Royale scoring, elimination brackets, LAN spectator views and OBS overlays.<br>
-<code>Node.js</code> <code>SQLite</code><br>
-<a href="https://github.com/B1ruu/ArenaSync">Explore project</a>
-</td></tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/B1ruu/PortPeek"><img src="./assets/portpeek.svg" width="60" alt="PortPeek"></a><br><strong><a href="https://github.com/B1ruu/PortPeek">PortPeek</a></strong><br>Cross-platform TCP port inspection CLI with process identification and JSON output.<br><code>TypeScript</code> <code>Node.js</code></td>
-<td width="50%" valign="top"><a href="https://github.com/B1ruu/CampusKit"><img src="./assets/calendar.svg" width="60" alt="CampusKit"></a><br><strong><a href="https://github.com/B1ruu/CampusKit">CampusKit</a></strong><br>Classes, exams, deadlines and study sessions in one weekly view.<br><code>React</code> <code>TypeScript</code> <code>Dexie</code></td>
-</tr><tr>
-<td valign="top"><a href="https://github.com/B1ruu/LifeOS"><img src="./assets/layers.svg" width="60" alt="LifeOS"></a><br><strong><a href="https://github.com/B1ruu/LifeOS">LifeOS</a></strong> · <a href="https://lifeos-orpin-psi.vercel.app/">Live demo</a><br>Local-first tasks, habits and spending tracker.<br><code>TypeScript</code> <code>IndexedDB</code></td>
-<td valign="top"><a href="https://github.com/B1ruu/student-connect"><img src="./assets/chat.svg" width="60" alt="StudentConnect"></a><br><strong><a href="https://github.com/B1ruu/student-connect">StudentConnect</a></strong><br>Find classmates, pitch projects and build teams.<br><code>React</code> <code>Express</code> <code>MongoDB</code></td>
-</tr></table>
+<p align="center">
+<a href="https://github.com/B1ruu/ArenaSync"><img src="./assets/card-arenasync.svg" width="720" alt="ArenaSync: Offline-first tournament management"></a>
+<a href="https://github.com/B1ruu/PortPeek"><img src="./assets/card-portpeek.svg" width="720" alt="PortPeek: Cross-platform TCP port inspection"></a>
+<a href="https://github.com/B1ruu/CampusKit"><img src="./assets/card-campuskit.svg" width="720" alt="CampusKit: Academic planning"></a>
+<a href="https://github.com/B1ruu/LifeOS"><img src="./assets/card-lifeos.svg" width="720" alt="LifeOS: Local-first productivity"></a>
+<a href="https://github.com/B1ruu/student-connect"><img src="./assets/card-student-connect.svg" width="720" alt="StudentConnect: Student collaboration"></a>
+</p>
+
+[LifeOS live demo](https://lifeos-orpin-psi.vercel.app/) · [ArenaSync release notes](https://github.com/B1ruu/ArenaSync/blob/main/RELEASE.md)
 
 ## Technical toolkit
 
@@ -40,7 +34,7 @@ Offline-first esports tournament management, Battle Royale scoring, elimination 
 
 ## GitHub activity
 
-[Public repository statistics](https://github.com/B1ruu/B1ruu/blob/main/assets/stats.svg) · refreshed daily by GitHub Actions.
+Public repository statistics are refreshed daily by [GitHub Actions](https://github.com/B1ruu/B1ruu/actions/workflows/profile-stats.yml).
 
 <p align="center"><img src="https://raw.githubusercontent.com/B1ruu/B1ruu/output/snake.svg" width="100%" alt="Animated GitHub contribution snake"></p>
 
