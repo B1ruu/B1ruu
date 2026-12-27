@@ -15,13 +15,13 @@ Currently learning data structures and algorithms, and building local-first appl
 <img src="./assets/divider.svg" width="100%" alt="">
 
 <p align="center">
-<a href="https://github.com/B1ruu/ArenaSync"><img src="./assets/card-arenasync.svg" width="98%" alt="ArenaSync — Esports tournament management"></a>
+<a href="https://github.com/B1ruu/ArenaSync"><img src="./assets/archive-arenasync-v2.svg" width="98%" alt="ArenaSync — Esports tournament management"></a>
 </p>
 <p align="center">
-<a href="https://github.com/B1ruu/PortPeek"><img src="./assets/card-portpeek.svg" width="48%" alt="PortPeek — TCP port inspection"></a>
-<a href="https://github.com/B1ruu/CampusKit"><img src="./assets/card-campuskit.svg" width="48%" alt="CampusKit — Academic planner"></a>
-<a href="https://github.com/B1ruu/LifeOS"><img src="./assets/card-lifeos.svg" width="48%" alt="LifeOS — Local-first productivity"></a>
-<a href="https://github.com/B1ruu/student-connect"><img src="./assets/card-student-connect.svg" width="48%" alt="StudentConnect — Student collaboration"></a>
+<a href="https://github.com/B1ruu/PortPeek"><img src="./assets/archive-portpeek-v2.svg" width="48%" alt="PortPeek — TCP port inspection"></a>
+<a href="https://github.com/B1ruu/CampusKit"><img src="./assets/archive-campuskit-v2.svg" width="48%" alt="CampusKit — Academic planner"></a>
+<a href="https://github.com/B1ruu/LifeOS"><img src="./assets/archive-lifeos-v2.svg" width="48%" alt="LifeOS — Local-first productivity"></a>
+<a href="https://github.com/B1ruu/student-connect"><img src="./assets/archive-student-connect-v2.svg" width="48%" alt="StudentConnect — Student collaboration"></a>
 </p>
 
 <p align="center"><a href="https://github.com/B1ruu?tab=repositories">Explore all repositories ↗</a></p>
