@@ -10,7 +10,9 @@ I'm a second-year B.Tech CSE student at ITER, India. I build practical software 
 
 Currently learning data structures and algorithms, and building local-first applications and tournament tools.
 
-## Featured projects
+## Featured projects · Project Archive
+
+<img src="./assets/divider.svg" width="100%" alt="">
 
 <p align="center">
 <a href="https://github.com/B1ruu/ArenaSync"><img src="./assets/card-arenasync.svg" width="98%" alt="ArenaSync — Esports tournament management"></a>
@@ -21,6 +23,8 @@ Currently learning data structures and algorithms, and building local-first appl
 <a href="https://github.com/B1ruu/LifeOS"><img src="./assets/card-lifeos.svg" width="48%" alt="LifeOS — Local-first productivity"></a>
 <a href="https://github.com/B1ruu/student-connect"><img src="./assets/card-student-connect.svg" width="48%" alt="StudentConnect — Student collaboration"></a>
 </p>
+
+<p align="center"><a href="https://github.com/B1ruu?tab=repositories">Explore all repositories ↗</a></p>
 
 ## Technical toolkit
 
@@ -33,6 +37,8 @@ Currently learning data structures and algorithms, and building local-first appl
 Public repository statistics are refreshed daily by [GitHub Actions](https://github.com/B1ruu/B1ruu/actions/workflows/profile-stats.yml).
 
 <p align="center"><img src="https://raw.githubusercontent.com/B1ruu/B1ruu/output/snake.svg" width="100%" alt="Animated GitHub contribution snake"></p>
+
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## Let's connect
 
