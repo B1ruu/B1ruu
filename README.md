@@ -13,14 +13,14 @@ I’m a second-year B.Tech Computer Science student at ITER, India. I build offl
 
 <table>
   <tr>
-    <td align="center" width="88">🎮</td>
+    <td align="center" width="88"><a href="https://github.com/B1ruu/ArenaSync"><img src="./assets/arena.svg" width="60" alt="ArenaSync"></a></td>
     <td>
       <strong><a href="https://github.com/B1ruu/ArenaSync">ArenaSync</a></strong> &nbsp; <code>Node.js</code> <code>SQLite</code> &nbsp; <code>Release candidate</code><br>
       Offline-first esports tournament management with Battle Royale scoring, elimination brackets, LAN spectator views and OBS overlays.
     </td>
   </tr>
   <tr>
-    <td align="center" width="88">⌨️</td>
+    <td align="center" width="88"><a href="https://github.com/B1ruu/PortPeek"><img src="./assets/portpeek.svg" width="60" alt="PortPeek"></a></td>
     <td>
       <strong><a href="https://github.com/B1ruu/PortPeek">PortPeek</a></strong> &nbsp; <code>TypeScript</code> <code>Node.js</code><br>
       A cross-platform CLI for identifying busy TCP ports and the processes behind them, with JSON output for automation.
