@@ -1,0 +1,25 @@
+name: Validate profile assets
+on:
+  push:
+    branches: [main]
+    paths: ['README.md', 'assets/**', '.github/workflows/validate.yml']
+  pull_request:
+    paths: ['README.md', 'assets/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import pathlib, re, xml.etree.ElementTree as ET
+          readme = pathlib.Path('README.md').read_text()
+          for path in re.findall(r'(?:src|href)="\./([^"]+)"', readme):
+              assert pathlib.Path(path).is_file(), f'Missing asset: {path}'
+          for path in pathlib.Path('assets').glob('*.svg'):
+              ET.parse(path)
+          print('Local README assets and SVG syntax validated')
+          PY
