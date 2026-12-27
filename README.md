@@ -26,11 +26,11 @@ Currently learning data structures and algorithms, and building local-first appl
 
 | Area | Tools |
 | --- | --- |
-| Languages | TypeScript · JavaScript · Python · C · C++ |
-| Frontend | React · Tailwind CSS |
-| Backend | Node.js · Express |
-| Data | MongoDB · SQLite · IndexedDB |
-| Workflow | Git · GitHub · VS Code · Vercel |
+| Languages | <img src="./assets/toolkit-languages.svg" width="500" alt="TypeScript, JavaScript, Python, C, C++"> |
+| Frontend | <img src="./assets/toolkit-frontend.svg" width="200" alt="React, Tailwind CSS"> |
+| Backend | <img src="./assets/toolkit-backend.svg" width="200" alt="Node.js, Express"> |
+| Data | <img src="./assets/toolkit-data.svg" width="300" alt="MongoDB, SQLite, IndexedDB"> |
+| Workflow | <img src="./assets/toolkit-workflow.svg" width="400" alt="Git, GitHub, VS Code, Vercel"> |
 
 ## GitHub activity
 
