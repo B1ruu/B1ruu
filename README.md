@@ -1,17 +1,31 @@
 <img src="./assets/night.svg" width="100%" alt="Hi, I’m Biru. B.Tech student and web developer. A cat sits beside a glowing monitor above a moonlit city.">
 
-**Campus Wi-Fi can drop. My timetable shouldn’t disappear with it.**
+**Building practical software that works even when the internet doesn’t.**
 
-I’m a B.Tech student in India building web apps for everyday student life. I’m especially interested in how much an app can do right in the browser, even offline.
+I’m a second-year B.Tech Computer Science student at ITER, India. I build offline-first web apps, esports tournament software and developer tools, with a focus on practical workflows and reliable local data.
 
 <p>
   <a href="https://www.linkedin.com/in/birupakshya-mahakul/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="32"></a>&nbsp;
   <a href="mailto:birupakshya.mahakul.17@gmail.com"><img src="./assets/email.svg" alt="Email Biru" height="32"></a>
 </p>
 
-## What I’m building
+## Featured projects
 
 <table>
+  <tr>
+    <td align="center" width="88">🎮</td>
+    <td>
+      <strong><a href="https://github.com/B1ruu/ArenaSync">ArenaSync</a></strong> &nbsp; <code>Node.js</code> <code>SQLite</code> &nbsp; <code>Release candidate</code><br>
+      Offline-first esports tournament management with Battle Royale scoring, elimination brackets, LAN spectator views and OBS overlays.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="88">⌨️</td>
+    <td>
+      <strong><a href="https://github.com/B1ruu/PortPeek">PortPeek</a></strong> &nbsp; <code>TypeScript</code> <code>Node.js</code><br>
+      A cross-platform CLI for identifying busy TCP ports and the processes behind them, with JSON output for automation.
+    </td>
+  </tr>
   <tr>
     <td align="center" width="88"><a href="https://github.com/B1ruu/CampusKit"><img src="./assets/calendar.svg" width="60" alt="CampusKit"></a></td>
     <td>
@@ -37,9 +51,10 @@ I’m a B.Tech student in India building web apps for everyday student life. I�
 
 ## My toolkit
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,nodejs,mongodb,c,cpp,py,git,vscode" alt="TypeScript, JavaScript, React, Tailwind CSS, Node.js, MongoDB, C, C++, Python, Git, and VS Code">
+<img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,nodejs,sqlite,mongodb,c,cpp,py,git,vscode" alt="TypeScript, JavaScript, React, Tailwind CSS, Node.js, SQLite, MongoDB, C, C++, Python, Git, and VS Code">
 
 📚 **Currently learning** &nbsp; Data structures and algorithms.<br>
+🛠️ **Currently building** &nbsp; Offline-first tournament tools and local-first applications.<br>
 🎮 **After class** &nbsp; Gaming and following esports.
 
 <details>
