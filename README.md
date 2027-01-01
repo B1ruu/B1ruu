@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/valley-still.webp">
-  <img src="./assets/valley.webp" width="100%" alt="Hi, I’m Biru. A pixel cat watches shooting stars above a moonlit mountain cabin.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/camp-still.webp">
+  <img src="./assets/camp.webp" width="100%" alt="Hi, I’m Biru. Gamer + coder. A pixel cat in headphones sits by a moonlit river.">
 </picture>
 
 <h1 align="center">Birupakshya Mahakul</h1>
@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  I build offline apps for students and esports organizers, plus tools for developers.<br>
-  I’m studying data structures and algorithms.
+  I play games and build the tools behind the scoreboard.<br>
+  With <a href="https://github.com/B1ruu/ArenaSync#try-it-in-a-minute">ArenaSync</a>, one laptop can run a tournament even when the internet drops.
 </p>
 
 <p align="center">
@@ -23,8 +23,8 @@
 
 <p>
   <a href="https://github.com/B1ruu/ArenaSync"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/arena.svg"><img align="left" src="./assets/projects/arena.svg" width="62" alt="ArenaSync repository"></picture></a>
-  <strong><a href="https://github.com/B1ruu/ArenaSync">ArenaSync</a></strong> · Esports<br>
-  Run offline tournaments with live standings and OBS overlays.<br>
+  <strong><a href="https://github.com/B1ruu/ArenaSync">ArenaSync</a></strong> · Esports tournaments<br>
+  Run brackets, score matches and stream standings in OBS.<br>
   <code>Node.js</code> <code>SQLite</code> &nbsp; <a href="https://github.com/B1ruu/ArenaSync/releases/latest">Windows release ↗</a>
 </p>
 
@@ -58,12 +58,13 @@
 
 <p align="center"><a href="./PROJECTS.md">Project archive</a> &nbsp;·&nbsp; <a href="https://github.com/B1ruu?tab=repositories">All repositories ↗</a></p>
 
-## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/tools.svg"><img src="./assets/tools.svg" width="24" alt=""></picture> Tools I use
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/tools.svg"><img src="./assets/tools.svg" width="24" alt=""></picture> Developer loadout
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,py,c,cpp" width="210" alt="TypeScript, JavaScript, Python, C, C++">
   <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,mongodb" width="210" alt="React, Tailwind CSS, Node.js, Express, MongoDB">
-  <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode,vercel" width="210" alt="SQLite, Git, GitHub, VS Code, Vercel">
+  <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode,vercel" width="210" alt="SQLite, Git, GitHub, VS Code, Vercel"><br>
+  Currently studying data structures and algorithms.
 </p>
 
 ## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/heart.svg"><img src="./assets/heart.svg" width="24" alt=""></picture> GitHub activity
@@ -72,5 +73,37 @@
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stats.svg">
   <img src="https://raw.githubusercontent.com/B1ruu/B1ruu/output/snake.svg" width="100%" alt="My public GitHub activity">
 </picture>
+
+<details>
+<summary><strong>🎮 Bonus level · Get the cat home</strong></summary>
+
+Each arrow moves the cat one tile. Which route reaches the cabin without touching water? Open a route to try it.
+
+<p align="center">
+  <img src="./assets/crossing.svg" width="420" alt="Three rows of seven tiles. Top row from left to right is water, grass, three bridge tiles, water, grass. Middle row is cat, grass, grass, water, grass, grass, cabin. Bottom row is grass, grass, bridge, water, water, grass, grass.">
+</p>
+
+<details>
+<summary><strong>A</strong> &nbsp; <strong>→&ensp;↓&ensp;→&ensp;→&ensp;↑&ensp;→&ensp;→&ensp;→</strong></summary>
+<p>Splash! The lower bridge ends one tile short. Try the upper crossing.</p>
+</details>
+
+<details>
+<summary><strong>B</strong> &nbsp; <strong>→&ensp;→&ensp;↑&ensp;→&ensp;→&ensp;↓&ensp;→&ensp;→</strong></summary>
+<p><strong>Level clear!</strong> Eight moves, dry paws and a warm cabin.</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/home.svg">
+    <img src="./assets/home.svg" width="420" alt="The cat crosses the top bridge, turns down and reaches the cabin.">
+  </picture>
+</p>
+</details>
+
+<details>
+<summary><strong>C</strong> &nbsp; <strong>→&ensp;→&ensp;↑&ensp;→&ensp;→&ensp;→&ensp;↓&ensp;→</strong></summary>
+<p>So close! Turn down at the far end of the bridge before heading right.</p>
+</details>
+
+</details>
 
 <p align="center"><a href="./assets/stats.svg">Repository stats</a> &nbsp;·&nbsp; <a href="#birupakshya-mahakul">Back to top ↑</a></p>
