@@ -19,8 +19,6 @@
   <a href="mailto:birupakshya.mahakul.17@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/arcade/still/email.svg"><img src="./assets/arcade/email.svg" alt="Email Biru" height="36"></picture></a>
 </p>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/arcade/still/runner.svg"><img src="./assets/arcade/runner.svg" width="100%" alt="A pixel cat collects coins between two portals."></picture>
-
 ## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/arcade/still/star.svg"><img src="./assets/arcade/star.svg" width="24" alt=""></picture> Selected projects
 
 <p>
