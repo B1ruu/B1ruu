@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="72" viewBox="0 0 123 36">
+<style>@media (prefers-reduced-motion:no-preference){.arrow{animation:go 1.9s steps(3) infinite}.send{animation:send 4.8s steps(3) 0s infinite}.trail{animation:edge 4s linear 0s infinite}}
+@keyframes edge{to{stroke-dashoffset:-384}}@keyframes go{0%,30%,100%{transform:translateX(0)}58%{transform:translateX(3px)}}@keyframes send{0%,62%,88%,100%{transform:translateY(0)}74%{transform:translateY(-3px)}}</style>
+<path d="M7 1H116v3h4v4h2v20h-3v4h-4v3H7v-3H3v-4H1V8h2V4h4Z" fill="#14132f" stroke="#5df8ff" stroke-opacity=".6" stroke-width="2"/><path class="trail" d="M7 1H116v3h4v4h2v20h-3v4h-4v3H7v-3H3v-4H1V8h2V4h4Z" fill="none" stroke="#5df8ff" stroke-width="2" stroke-dasharray="24 360"/><g transform="translate(0 2)"><g class="send"><rect x="12" y="8" width="16" height="16" rx="2" fill="#5df8ff" shape-rendering="geometricPrecision"/><text x="13.5" y="21.5" font-size="14" font-family="Arial,sans-serif" font-weight="bold" fill="#182b4b">in</text>
+</g><text x="36" y="21" fill="#fff" font-family="Arial,sans-serif" font-weight="bold" font-size="14">LinkedIn</text><g transform="translate(100 11)"><path class="arrow" stroke="#5df8ff" fill="none" stroke-width="2" d="m0 0 5 5-5 5m6-10 5 5-5 5"/></g></g>
+</svg>

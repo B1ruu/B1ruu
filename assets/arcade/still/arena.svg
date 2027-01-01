@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+<title>ArenaSync controller</title>
+
+<defs><linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#0f0a25"/><stop offset=".94" stop-color="#194563"/></linearGradient></defs>
+<rect x=".25" y=".25" width="31.5" height="31.5" rx="5" fill="url(#sky)" stroke="#62fbe2" stroke-width=".5" stroke-opacity=".4" shape-rendering="geometricPrecision"/>
+<rect class="line" x="1" y="1" width="30" height="30" rx="4.5" fill="none" stroke="#64fff3" stroke-width=".8" stroke-dasharray="9 107" shape-rendering="geometricPrecision"/><g transform="translate(0 -1)"><g class="glyph">
+<path class="star" fill="#fff4b1" d="M23 3h1v3h-1zM22 4h3v1h-3zM8 27h1v1H8zM10 28h1v1h-1z"/>
+<path fill="#62fbe2" d="M5 6h1v1H5zM25 25h2v1h-2zM26 24h1v3h-1z"/><path fill="#b1ccff" d="M4 23h1v1H4zM27 9h1v1h-1z"/><path fill="#1c9aaf" d="M8 10h16v2h2v3h1v8h-5v-2h-3v-2h-6v2h-3v2H5v-8h1v-3h2z"/><path fill="#62fbe2" d="M8 9h16v2h2v3h1v7h-4v-2h-3v-2h-8v2H9v2H5v-7h1v-3h2z"/><path fill="#101338" d="M10 12h2v2h2v2h-2v2h-2v-2H8v-2h2zM21 12h2v2h-2zM23 14h2v2h-2zM19 14h2v2h-2zM21 16h2v2h-2z"/><path fill="#fbffff" d="M8 9h16v1H8zM15 12h2v1h-2z"/>
+<path class="tap" fill="#ff95aa" d="M21 12h2v2h-2zM19 14h2v2h-2z"/><path class="tap" fill="#ffdc7f" d="M23 14h2v2h-2zM21 16h2v2h-2z"/>
+</g></g><rect x="6" y="26" width="2" height="3" class="meter" fill="#64fff3" opacity=".85"/><rect x="9.6" y="26" width="2" height="3" class="meter" fill="#64fff3" opacity=".85"/><rect x="13.2" y="26" width="2" height="3" class="meter" fill="#64fff3" opacity=".85"/><rect x="16.8" y="26" width="2" height="3" class="meter" fill="#64fff3" opacity=".85"/><rect x="20.4" y="26" width="2" height="3" class="meter" fill="#64fff3" opacity=".85"/><rect x="24" y="26" width="2" height="3" class="meter" fill="#64fff3" opacity=".85"/></svg>
