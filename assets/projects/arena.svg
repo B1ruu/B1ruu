@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+<title>ArenaSync controller</title>
+<style>
+  @media (prefers-reduced-motion: no-preference) { .tap{animation:press 4s steps(1,end) infinite} .star{animation:shine 5.7s steps(4) infinite} }
+  @keyframes press{0%,75%,84%,94%,100%{opacity:1}76%,90%{opacity:.15}}@keyframes shine{0%,70%,100%{opacity:.2}80%,90%{opacity:1}}
+</style>
+<defs><linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#0a1032"/><stop offset=".94" stop-color="#194563"/></linearGradient></defs>
+<rect x=".25" y=".25" width="31.5" height="31.5" rx="5" fill="url(#sky)" stroke="#62fbe2" stroke-width=".5" stroke-opacity=".4" shape-rendering="geometricPrecision"/>
+<path fill="#070d2b" d="M1 23h2v2h2v1h4v1h3v2h7v-1h4v-2h3v-1h3v-2h2v6h-2v2H3v-2H1Z"/>
+<path class="star" fill="#fff4b1" d="M23 3h1v3h-1zM22 4h3v1h-3zM8 27h1v1H8zM10 28h1v1h-1z"/>
+<path fill="#62fbe2" d="M5 6h1v1H5zM25 25h2v1h-2zM26 24h1v3h-1z"/><path fill="#b1ccff" d="M4 23h1v1H4zM27 9h1v1h-1z"/><path fill="#1c9aaf" d="M8 10h16v2h2v3h1v8h-5v-2h-3v-2h-6v2h-3v2H5v-8h1v-3h2z"/><path fill="#62fbe2" d="M8 9h16v2h2v3h1v7h-4v-2h-3v-2h-8v2H9v2H5v-7h1v-3h2z"/><path fill="#101338" d="M10 12h2v2h2v2h-2v2h-2v-2H8v-2h2zM21 12h2v2h-2zM23 14h2v2h-2zM19 14h2v2h-2zM21 16h2v2h-2z"/><path fill="#fbffff" d="M8 9h16v1H8zM15 12h2v1h-2z"/>
+<path class="tap" fill="#ff95aa" d="M21 12h2v2h-2zM19 14h2v2h-2z"/><path class="tap" style="animation-delay:.24s" fill="#ffdc7f" d="M23 14h2v2h-2zM21 16h2v2h-2z"/>
+</svg>

@@ -1,49 +1,76 @@
-<img src="./assets/cinematic-landscape.svg" width="100%" alt="Biru — cinematic moonlit mountain landscape, B.Tech CSE and software developer">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/valley-still.webp">
+  <img src="./assets/valley.webp" width="100%" alt="Hi, I’m Biru. A pixel cat watches shooting stars above a moonlit mountain cabin.">
+</picture>
 
 <h1 align="center">Birupakshya Mahakul</h1>
-<p align="center"><strong>Second-year B.Tech Student at KIIT · Software Developer</strong></p>
-<p align="center">Offline-first applications · Developer tools · Esports software</p>
-
-## About me
-
-I'm a second-year B.Tech student at KIIT, India. I build practical software that solves everyday problems, works reliably offline where possible, and gives users control over their data.
-
-Currently learning data structures and algorithms, and building local-first applications and tournament tools.
-
-## Featured projects · Project Archive
-
-<img src="./assets/divider.svg" width="100%" alt="">
 
 <p align="center">
-<a href="https://github.com/B1ruu/ArenaSync"><img src="./assets/archive-arenasync-v2.svg" width="98%" alt="ArenaSync — Esports tournament management"></a>
+  <strong>Software developer · Second-year B.Tech CSE student at KIIT, India</strong>
 </p>
-<p align="center">
-<a href="https://github.com/B1ruu/PortPeek"><img src="./assets/archive-portpeek-v2.svg" width="48%" alt="PortPeek — TCP port inspection"></a>
-<a href="https://github.com/B1ruu/CampusKit"><img src="./assets/archive-campuskit-v2.svg" width="48%" alt="CampusKit — Academic planner"></a>
-<a href="https://github.com/B1ruu/LifeOS"><img src="./assets/archive-lifeos-v2.svg" width="48%" alt="LifeOS — Local-first productivity"></a>
-<a href="https://github.com/B1ruu/student-connect"><img src="./assets/archive-student-connect-v2.svg" width="48%" alt="StudentConnect — Student collaboration"></a>
-</p>
-
-<p align="center"><a href="https://github.com/B1ruu?tab=repositories">Explore all repositories ↗</a></p>
-
-## Technical toolkit
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,py,c,cpp,react,tailwind,nodejs,express,mongodb,sqlite,git,github,vscode,vercel&amp;perline=15&amp;theme=dark" width="100%" alt="TypeScript, JavaScript, Python, C, C++, React, Tailwind CSS, Node.js, Express, MongoDB, SQLite, Git, GitHub, VS Code, Vercel">
+  I build offline apps for students and esports organizers, plus tools for developers.<br>
+  I’m studying data structures and algorithms.
 </p>
-
-## GitHub activity
-
-Public repository statistics are refreshed daily by [GitHub Actions](https://github.com/B1ruu/B1ruu/actions/workflows/profile-stats.yml).
-
-<p align="center"><img src="https://raw.githubusercontent.com/B1ruu/B1ruu/output/snake.svg" width="100%" alt="Animated GitHub contribution snake"></p>
-
-<img src="./assets/divider.svg" width="100%" alt="">
-
-## Let's connect
 
 <p align="center">
-<a href="https://www.linkedin.com/in/birupakshya-mahakul/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="32"></a>&nbsp;
-<a href="mailto:birupakshya.mahakul.17@gmail.com"><img src="./assets/email.svg" alt="Email" height="32"></a>
+  <a href="https://www.linkedin.com/in/birupakshya-mahakul/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/linkedin.svg"><img src="./assets/linkedin.svg" alt="LinkedIn" height="32"></picture></a>&nbsp;
+  <a href="mailto:birupakshya.mahakul.17@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/email.svg"><img src="./assets/email.svg" alt="Email Biru" height="32"></picture></a>
 </p>
-<p align="center"><sub>Designed &amp; built by B1ruu</sub></p>
+
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/star.svg"><img src="./assets/star.svg" width="24" alt=""></picture> Selected projects
+
+<p>
+  <a href="https://github.com/B1ruu/ArenaSync"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/arena.svg"><img align="left" src="./assets/projects/arena.svg" width="62" alt="ArenaSync repository"></picture></a>
+  <strong><a href="https://github.com/B1ruu/ArenaSync">ArenaSync</a></strong> · Esports<br>
+  Run offline tournaments with live standings and OBS overlays.<br>
+  <code>Node.js</code> <code>SQLite</code> &nbsp; <a href="https://github.com/B1ruu/ArenaSync/releases/latest">Windows release ↗</a>
+</p>
+
+<p>
+  <a href="https://github.com/B1ruu/PortPeek"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/terminal.svg"><img align="left" src="./assets/projects/terminal.svg" width="62" alt="PortPeek repository"></picture></a>
+  <strong><a href="https://github.com/B1ruu/PortPeek">PortPeek</a></strong> · CLI<br>
+  Find the process behind a “port already in use” error.<br>
+  <code>TypeScript</code> <code>Node.js</code> &nbsp; <a href="https://github.com/B1ruu/PortPeek/releases/latest">Release ↗</a>
+</p>
+
+<p>
+  <a href="https://github.com/B1ruu/CampusKit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/calendar.svg"><img align="left" src="./assets/projects/calendar.svg" width="62" alt="CampusKit repository"></picture></a>
+  <strong><a href="https://github.com/B1ruu/CampusKit">CampusKit</a></strong> · Student planner<br>
+  Plan your week around classes, assignments and exams.<br>
+  <code>React</code> <code>Dexie</code> &nbsp; <a href="https://github.com/B1ruu/CampusKit#development">Run locally ↗</a>
+</p>
+
+<p>
+  <a href="https://github.com/B1ruu/LifeOS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/layers.svg"><img align="left" src="./assets/projects/layers.svg" width="62" alt="LifeOS repository"></picture></a>
+  <strong><a href="https://github.com/B1ruu/LifeOS">LifeOS</a></strong> · Workspace<br>
+  Track tasks, habits and spending in your browser, even offline.<br>
+  <code>React</code> <code>IndexedDB</code> &nbsp; <a href="https://lifeos-orpin-psi.vercel.app/">Try LifeOS ↗</a>
+</p>
+
+<p>
+  <a href="https://github.com/B1ruu/student-connect"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/chat.svg"><img align="left" src="./assets/projects/chat.svg" width="62" alt="StudentConnect repository"></picture></a>
+  <strong><a href="https://github.com/B1ruu/student-connect">StudentConnect</a></strong> · Teams<br>
+  Pitch a project, find classmates and form a team.<br>
+  <code>React</code> <code>MongoDB</code> &nbsp; <a href="https://github.com/B1ruu/student-connect/blob/main/PROJECT_DOCUMENTATION.md">Project guide ↗</a>
+</p>
+
+<p align="center"><a href="./PROJECTS.md">Project archive</a> &nbsp;·&nbsp; <a href="https://github.com/B1ruu?tab=repositories">All repositories ↗</a></p>
+
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/tools.svg"><img src="./assets/tools.svg" width="24" alt=""></picture> Tools I use
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,c,cpp" width="210" alt="TypeScript, JavaScript, Python, C, C++">
+  <img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,mongodb" width="210" alt="React, Tailwind CSS, Node.js, Express, MongoDB">
+  <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode,vercel" width="210" alt="SQLite, Git, GitHub, VS Code, Vercel">
+</p>
+
+## <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/still/heart.svg"><img src="./assets/heart.svg" width="24" alt=""></picture> GitHub activity
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stats.svg">
+  <img src="https://raw.githubusercontent.com/B1ruu/B1ruu/output/snake.svg" width="100%" alt="My public GitHub activity">
+</picture>
+
+<p align="center"><a href="./assets/stats.svg">Repository stats</a> &nbsp;·&nbsp; <a href="#birupakshya-mahakul">Back to top ↑</a></p>
